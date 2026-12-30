@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Asesorías | CEFM UNSCH</title>
+  <meta name="description" content="Centro de Estudiantes de Ciencias Físico Matemáticas - Universidad Nacional de San Cristóbal de Huamanga, Ayacucho, Perú.">
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" href="../../static/img/logo.png">
+  <link rel="apple-touch-icon" href="../../static/img/logo.png">
+  <!-- SEO y Vista Previa en Google / Redes Sociales -->
+  <meta name="keywords" content="CEFM, Ciencias Físico Matemáticas, UNSCH, Ayacucho, centro de estudiantes, matemática, física">
+  <meta name="author" content="CEFM UNSCH">
+
+  <!-- Open Graph (vista previa en Google, Facebook, WhatsApp) -->
+  <meta property="og:title" content="CEFM UNSCH | Centro de Estudiantes de Ciencias Físico Matemáticas">
+  <meta property="og:description" content="Centro de Estudiantes de Ciencias Físico Matemáticas de la UNSCH, Ayacucho. Eventos, asesorías, biblioteca académica y representación estudiantil.">
+  <meta property="og:image" content="../../static/img/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;0,700;1,300&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../static/css/base.css">
+  <link rel="stylesheet" href="../../static/css/fragments/header.css">
+  <link rel="stylesheet" href="../../static/css/fragments/footer.css">
+  <link rel="stylesheet" href="../../static/css/asesorias/asesorias.css">
+  <link rel="stylesheet" href="../../static/css/responsive.css">
+</head>
+<body data-base="../../" class="subpagina">
+
+<section id="asesorias">
+  <div class="reveal">
+    <p class="section-label">Comunidad que aprende</p>
+    <h2 class="section-title">Asesorías &<br>Tutorías</h2>
+    <div class="divider"></div>
+  </div>
+
+  <!-- Bloque intro: descripción + modos de atención -->
+  <div class="asesorias-intro">
+    <div class="reveal">
+      <p class="section-desc">
+        Estudiantes destacados de Ciencias Físico Matemáticas ofrecen asesorías personalizadas
+        en cursos de matemática, física y computación. Ya seas de nuestra escuela o de cualquier otra carrera, aquí encuentras el refuerzo
+        que necesitas, virtual o presencial y a precio justo.
+      </p>
+      <div class="asesorias-badge-wrap">
+        <span class="asesoria-badge">✅ Estudiantes verificados</span>
+        <span class="asesoria-badge">🎯 Clases personalizadas</span>
+        <span class="asesoria-badge">📅 Horario flexible</span>
+      </div>
+    </div>
+
+    <div class="asesorias-modos reveal">
+      <div class="modo-card">
+        <div class="modo-icon">🖥️</div>
+        <h4>Virtual</h4>
+        <p>Sesiones por Zoom / Google Meet.</p>
+      </div>
+      <div class="modo-card">
+        <div class="modo-icon">🏫</div>
+        <h4>Presencial</h4>
+        <p>En las instalaciones de la UNSCH o en el lugar que coordines con el asesor.</p>
+      </div>
+      <div class="modo-card">
+        <div class="modo-icon">👤</div>
+        <h4>Individual</h4>
+        <p>Atención 100 % personalizada, avanza a tu ritmo y en los temas que más necesitas.</p>
+      </div>
+      <div class="modo-card">
+        <div class="modo-icon">👥</div>
+        <h4>Grupal</h4>
+        <p>Hasta 4 personas. Comparte el costo y aprende en equipo. Precio especial por grupo.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Filtros por categoría -->
+  <h3 class="cursos-section-title">Cursos disponibles</h3>
+
+  <div class="cursos-tabs">
+    <button class="curso-tab active" data-filtro="todos">Todos</button>
+    <button class="curso-tab" data-filtro="calculo">Cálculo</button>
+    <button class="curso-tab" data-filtro="algebra">Álgebra</button>
+    <button class="curso-tab" data-filtro="fisica">Física</button>
+    <button class="curso-tab" data-filtro="estadistica">Estadística</button>
+    <button class="curso-tab" data-filtro="programacion">Programación</button>
+  </div>
+
+  <div class="cursos-grid" id="cursosGrid">
+
+    <div class="curso-card visible" data-cat="calculo" data-nombre="Cálculo I: Límites y Derivadas" >
+      <div class="curso-top"><span class="curso-emoji">📐</span></div>
+      <h4>Cálculo I: Límites y Derivadas</h4>
+      <p>Límites, continuidad, derivadas e introducción a la integral.</p>
+      <div class="curso-footer"><button class="curso-btn" data-asesoria="Cálculo I: Límites y Derivadas">Solicitar →</button></div>
+    </div>
+
+    <div class="curso-card visible" data-cat="calculo" data-nombre="Cálculo II: Integrales y Series" >
+      <div class="curso-top"><span class="curso-emoji">∫</span></div>
+      <h4>Cálculo II: Integrales y Series</h4>
+      <p>Integral definida, técnicas de integración, series y aplicaciones.</p>
+      <div class="curso-footer"><button class="curso-btn" data-asesoria="Cálculo II: Integrales y Series">Solicitar →</button></div>
+    </div>
+
+    <div class="curso-card visible" data-cat="algebra" data-nombre="Álgebra Lineal" >
+      <div class="curso-top"><span class="curso-emoji">🔢</span></div>
+      <h4>Álgebra Lineal</h4>
+      <p>Matrices, sistemas lineales, espacios vectoriales, autovalores y diagonalización.</p>
+      <div class="curso-footer"><button class="curso-btn" data-asesoria="Álgebra Lineal">Solicitar →</button></div>
+    </div>
+
+    <div class="curso-card visible" data-cat="calculo" data-nombre="Análisis Real" >
+      <div class="curso-top"><span class="curso-emoji">🧮</span></div>
+      <h4>Análisis Real</h4>
+      <p>Sucesiones, series, continuidad, diferenciabilidad e integral de Riemann.</p>
+      <div class="curso-footer"><button class="curso-btn" data-asesoria="Análisis Real">Solicitar →</button></div>
+    </div>
+
+    <div class="curso-card visible" data-cat="fisica" data-nombre="Física I: Mecánica" >
+      <div class="curso-top"><span class="curso-emoji">⚙️</span></div>
+      <h4>Física I: Mecánica</h4>
+      <p>Cinemática, dinámica, trabajo y energía, momentum y colisiones.</p>
+      <div class="curso-footer"><button class="curso-btn" data-asesoria="Física I: Mecánica">Solicitar →</button></div>
+    </div>
+
+    <div class="curso-card visible" data-cat="fisica" data-nombre="Física II: Electromagnetismo" >
+      <div class="curso-top"><span class="curso-emoji">⚡</span></div>
+      <h4>Física II: Electromagnetismo</h4>
+      <p>Campos eléctricos y magnéticos, ley de Gauss, circuitos y ondas.</p>
+      <div class="curso-footer"><button class="curso-btn" data-asesoria="Física II: Electromagnetismo">Solicitar →</button></div>
+    </div>
+
+    <div class="curso-card visible" data-cat="estadistica" data-nombre="Probabilidad y Estadística" >
+      <div class="curso-top"><span class="curso-emoji">📊</span></div>
+      <h4>Probabilidad y Estadística</h4>
+      <p>Variables aleatorias, distribuciones, inferencia y regresión.</p>
+      <div class="curso-footer"><button class="curso-btn" data-asesoria="Probabilidad y Estadística">Solicitar →</button></div>
+    </div>
+
+    <div class="curso-card visible" data-cat="programacion" data-nombre="Python para Ciencias" >
+      <div class="curso-top"><span class="curso-emoji">🐍</span></div>
+      <h4>Python para Ciencias</h4>
+      <p>Programación básica, NumPy/Pandas y gráficas con Matplotlib.</p>
+      <div class="curso-footer"><button class="curso-btn" data-asesoria="Python para Ciencias">Solicitar →</button></div>
+    </div>
+
+
+    <!-- ════════════════════════════════════════════════
+    📚 CÓMO AGREGAR UN CURSO
+    ════════════════════════════════════════════════
+    Copia cualquier .curso-card y cambia:
+      · data-cat   → categoría (calculo | fisica | quimica |
+                      topografia | estadistica | programacion | minas)
+      · emoji      → ícono del curso
+      · data-precio→ precio para el WhatsApp
+      · .curso-precio → texto visible del precio
+      · h4         → nombre del curso
+      · p          → descripción breve
+      · .curso-nivel → nivel + clase CSS:
+           nivel-basico / nivel-medio / nivel-avanzado
+    ════════════════════════════════════════════════ -->
+
+    <!-- ✅ AGREGA MÁS CURSOS COPIANDO CUALQUIER .curso-card -->
+
+  </div>
+
+  <!-- CTA Banner -->
+  <div class="asesorias-cta reveal">
+    <div>
+      <h3>¿No encuentras tu curso? ¡Escríbenos!</h3>
+      <p>Tenemos asesores en muchas otras áreas. Si no ves tu materia en la lista, contáctanos por WhatsApp y te conectamos con el asesor correcto.</p>
+    </div>
+    <div class="asesorias-cta-btns">
+      <a rel="noopener noreferrer" href="https://wa.me/51966956499?text=Hola%2C%20quiero%20información%20sobre%20asesorías%20del%20CEFM"
+        target="_blank" class="btn-primary">
+        <i class="fab fa-whatsapp" style="font-size:1.1rem; margin-right:.4rem;"></i> WhatsApp
+      </a>
+      <a href="../../templates/contacto/contacto.html#contacto" class="btn-ghost">Ver Contacto</a>
+    </div>
+  </div>
+</section>
+
+<!-- Modal de inscripción a asesoría -->
+<div class="asesoria-modal-overlay" id="asesoriaModal">
+  <div class="asesoria-modal">
+    <button class="modal-close" data-cerrar>✕</button>
+    <p class="modal-titulo">Solicitar Asesoría</p>
+    <p class="modal-curso-nombre" id="modalCursoNombre">Cálculo I</p>
+    <form id="asesoriaForm">
+      <div class="modal-field">
+        <label>Tu nombre completo *</label>
+        <input type="text" id="asfNombre" placeholder="Nombre y apellidos" required>
+      </div>
+      <div class="modal-field">
+        <label>Tu WhatsApp *</label>
+        <input type="tel" id="asfTelefono" placeholder="+51 9XX XXX XXX" required>
+      </div>
+      <div class="modal-field">
+        <label>Carrera / Facultad</label>
+        <input type="text" id="asfCarrera" placeholder="Ej: Ciencias Físico Matemáticas">
+      </div>
+      <div class="modal-field">
+        <label>Modalidad preferida</label>
+        <select id="asfModalidad">
+          <option value="Virtual">Virtual (Zoom / Meet)</option>
+          <option value="Presencial">Presencial en la UNSCH</option>
+          <option value="Indistinto">Me es indistinto</option>
+        </select>
+      </div>
+      <div class="modal-field">
+        <label>Tipo de clase</label>
+        <select id="asfTipo">
+          <option value="Individual">Individual</option>
+          <option value="Grupal (hasta 4)">Grupal (hasta 4 personas)</option>
+        </select>
+      </div>
+      <button type="submit" class="modal-btn-wa">
+        <i class="fab fa-whatsapp"></i> Enviar solicitud por WhatsApp
+      </button>
+    </form>
+  </div>
+</div>
+
+<script src="../../static/js/fragments/header.js"></script>
+<script src="../../static/js/fragments/footer.js"></script>
+<script src="../../static/js/comun.js"></script>
+<script src="../../static/js/asesorias/asesorias.js"></script>
+</body>
+</html>

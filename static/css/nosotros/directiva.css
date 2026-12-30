@@ -1,0 +1,50 @@
+/* ============================================================
+       DIRECTIVA / EQUIPO
+       ============================================================ */
+    #directiva { background: var(--negro); }
+    .directiva-grid {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+      gap:2rem;
+    }
+
+    /* ─────────────────────────────────────────────────────────
+       👤 CÓMO AGREGAR UN MIEMBRO DE LA DIRECTIVA
+       ─────────────────────────────────────────────────────────
+       Copia el bloque <div class="miembro-card"> completo
+       y pégalo dentro de <div class="directiva-grid">.
+       Cambia:
+         · style="background-image:url(...)" → foto del miembro
+         · <h3> → nombre completo
+         · <span class="miembro-cargo"> → cargo
+         · <span class="miembro-ciclo"> → ciclo académico
+    ──────────────────────────────────────────────────────────── */
+
+    .miembro-card {
+      text-align:center;
+      transition: transform .3s;
+    }
+    .miembro-card:hover { transform:translateY(-5px); }
+    .miembro-foto {
+      width:160px; height:160px;
+      border-radius:50%;
+      margin:0 auto 1.2rem;
+      background:var(--roca) center/cover;
+      border:3px solid var(--gris-oscuro);
+      position:relative;
+      transition:border-color .3s;
+      /*
+      ┌────────────────────────────────────────────────────────┐
+      │  📸 FOTO DEL MIEMBRO                                   │
+      │  Reemplaza background-image con la foto del miembro   │
+      │  Ej: url('../../img/directiva/presidente.jpg')               │
+      └────────────────────────────────────────────────────────┘
+      */
+    }
+    .miembro-card:hover .miembro-foto { border-color:var(--oro); }
+    .miembro-card h3 { font-size:.95rem; font-weight:700; color:var(--blanco); margin-bottom:.3rem; }
+    .miembro-cargo {
+      display:block; font-size:.68rem; letter-spacing:.15em;
+      text-transform:uppercase; color:var(--oro); margin-bottom:.25rem;
+    }
+    .miembro-ciclo { font-size:.73rem; color:var(--gris-claro); }

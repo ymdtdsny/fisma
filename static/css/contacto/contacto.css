@@ -1,0 +1,74 @@
+/* ============================================================
+       CONTACTO
+       ============================================================ */
+    #contacto {
+      background: var(--gris-oscuro);
+    }
+    .contacto-inner {
+      display:grid; grid-template-columns:1fr 1fr; gap:5rem;
+    }
+    .contacto-info { }
+    .contacto-datos { margin-top:2rem; display:flex; flex-direction:column; gap:1.2rem; }
+    .dato-fila {
+      display:flex; gap:1rem; align-items:flex-start;
+    }
+    .dato-fila-icon {
+      width:42px; height:42px; flex-shrink:0;
+      background:rgba(201,146,43,.1);
+      border:1px solid rgba(201,146,43,.25);
+      border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      font-size:1.1rem; color:var(--oro);
+    }
+    .dato-fila-text strong { display:block; font-size:.8rem; color:var(--blanco); margin-bottom:.15rem; }
+    .dato-fila-text span { font-size:.78rem; color:var(--gris-claro); line-height:1.5; }
+
+    .redes { display:flex; gap:1rem; margin-top:2rem; flex-wrap:wrap; }
+    .red-btn {
+      display:flex; align-items:center; gap:.5rem;
+      padding:.6rem 1.2rem;
+      border:1px solid var(--gris-medio);
+      border-radius:2px;
+      font-size:.75rem; font-weight:600;
+      letter-spacing:.1em; text-transform:uppercase;
+      color:var(--gris-claro);
+      transition: border-color .2s, color .2s;
+    }
+    .red-btn:hover { border-color:var(--oro); color:var(--oro); }
+
+    /* Formulario */
+    .contacto-form { }
+    .form-group { margin-bottom:1.2rem; }
+    .form-group label {
+      display:block; font-size:.7rem; letter-spacing:.15em;
+      text-transform:uppercase; color:var(--gris-claro); margin-bottom:.4rem;
+    }
+    .form-group input,
+    .form-group textarea {
+      width:100%;
+      padding:.85rem 1rem;
+      background:var(--carbon);
+      border:1px solid var(--gris-medio);
+      border-radius:2px;
+      color:var(--blanco);
+      font-family:'Barlow',sans-serif;
+      font-size:.9rem;
+      outline:none;
+      transition:border-color .2s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus { border-color:var(--oro); }
+    .form-group textarea { resize:vertical; min-height:120px; }
+    .form-submit {
+      width:100%;
+      padding:.9rem;
+      background:var(--oro);
+      color:var(--negro);
+      font-weight:700;
+      font-size:.85rem;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      border:none; border-radius:2px; cursor:pointer;
+      transition: background .2s;
+    }
+    .form-submit:hover { background:var(--oro-claro); }

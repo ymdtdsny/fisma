@@ -1,0 +1,58 @@
+/* ============================================================
+       FOOTER
+       ============================================================ */
+    footer {
+      background: var(--negro);
+      padding:4rem 6% 2rem;
+      border-top:1px solid var(--gris-oscuro);
+    }
+    .footer-top {
+      display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:3rem;
+      margin-bottom:3rem;
+    }
+    .footer-brand { }
+    .footer-brand-name {
+      font-family:'Bebas Neue',sans-serif;
+      font-size:1.4rem; letter-spacing:.1em;
+      color:var(--oro); margin-bottom:.5rem;
+    }
+    .footer-brand p { font-size:.78rem; color:var(--gris-claro); line-height:1.65; margin-bottom:1rem; }
+    .footer-col h4 {
+      font-size:.68rem; letter-spacing:.25em;
+      text-transform:uppercase; color:var(--oro);
+      margin-bottom:1.2rem;
+    }
+    .footer-col ul { display:flex; flex-direction:column; gap:.65rem; }
+    .footer-col ul li a {
+      font-size:.78rem; color:var(--gris-claro);
+      transition:color .2s;
+    }
+    .footer-col ul li a:hover { color:var(--blanco); }
+
+    .footer-bottom {
+      padding-top:2rem;
+      border-top:1px solid var(--gris-oscuro);
+      display:flex; align-items:center; justify-content:space-between;
+      flex-wrap:wrap; gap:1rem;
+    }
+    .footer-bottom p { font-size:.72rem; color:var(--gris-claro); }
+    .footer-bottom span { color:var(--oro); }
+
+    /* ============================================================
+       SCROLL TO TOP
+       ============================================================ */
+    #scroll-top {
+      position:fixed; bottom:2rem; right:2rem;
+      width:46px; height:46px;
+      background:var(--oro);
+      color:var(--negro);
+      border:none; border-radius:50%;
+      font-size:1.2rem; cursor:pointer;
+      display:flex; align-items:center; justify-content:center;
+      z-index:800;
+      opacity:0; pointer-events:none;
+      transition:opacity .3s, transform .3s;
+      box-shadow:0 4px 16px rgba(0,0,0,.4);
+    }
+    #scroll-top.visible { opacity:1; pointer-events:all; }
+    #scroll-top:hover { transform:translateY(-3px); }

@@ -1,0 +1,426 @@
+/* ============================================================
+   ASESORÍAS / TUTORÍAS
+   ============================================================ */
+    #asesorias { background: var(--gris-oscuro); }
+
+    .asesorias-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      margin-bottom: 4rem;
+    }
+
+    .asesorias-badge-wrap {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+
+    .asesoria-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      padding: .4rem 1rem;
+      background: rgba(201,146,43,.08);
+      border: 1px solid rgba(201,146,43,.3);
+      border-radius: 2px;
+      font-size: .68rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--oro);
+      font-weight: 600;
+    }
+
+    .asesorias-modos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+    }
+
+    .modo-card {
+      background: var(--carbon);
+      border: 1px solid var(--gris-medio);
+      border-radius: 3px;
+      padding: 1.8rem 1.5rem;
+      text-align: center;
+      transition: border-color .3s, transform .3s;
+      position: relative;
+      overflow: hidden;
+    }
+    .modo-card::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--oro), var(--acento));
+      transform: scaleX(0);
+      transition: transform .3s;
+    }
+    .modo-card:hover { border-color: var(--oro); transform: translateY(-4px); }
+    .modo-card:hover::before { transform: scaleX(1); }
+    .modo-icon { font-size: 2.2rem; margin-bottom: .75rem; }
+    .modo-card h4 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.2rem;
+      letter-spacing: .08em;
+      color: var(--blanco);
+      margin-bottom: .4rem;
+    }
+    .modo-card p { font-size: .78rem; color: var(--gris-claro); line-height: 1.6; }
+
+    /* Grid de cursos */
+    .cursos-section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      color: var(--blanco);
+      letter-spacing: .06em;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+    }
+    .cursos-section-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--gris-medio);
+    }
+
+    .cursos-tabs {
+      display: flex;
+      gap: .5rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+    .curso-tab {
+      padding: .4rem 1.1rem;
+      background: transparent;
+      border: 1px solid var(--gris-medio);
+      border-radius: 2px;
+      color: var(--gris-claro);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all .2s;
+    }
+    .curso-tab.active,
+    .curso-tab:hover {
+      background: var(--oro);
+      border-color: var(--oro);
+      color: var(--negro);
+    }
+
+    .cursos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1.2rem;
+      margin-bottom: 3rem;
+    }
+
+    .curso-card {
+      background: var(--carbon);
+      border: 1px solid var(--gris-medio);
+      border-radius: 3px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: .6rem;
+      transition: border-color .25s, box-shadow .25s, transform .25s;
+      position: relative;
+    }
+    .curso-card:hover {
+      border-color: rgba(201,146,43,.5);
+      box-shadow: 0 8px 32px rgba(0,0,0,.3);
+      transform: translateY(-3px);
+    }
+    .curso-card[data-cat] { display: none; }
+    .curso-card[data-cat].visible { display: flex; }
+
+    .curso-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .curso-emoji { font-size: 1.8rem; }
+    .curso-precio {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.15rem;
+      color: var(--oro);
+      letter-spacing: .04em;
+    }
+    .curso-card h4 {
+      font-size: .9rem;
+      font-weight: 700;
+      color: var(--blanco);
+      line-height: 1.35;
+    }
+    .curso-card p {
+      font-size: .75rem;
+      color: var(--gris-claro);
+      line-height: 1.55;
+      flex: 1;
+    }
+    .curso-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: .4rem;
+      padding-top: .8rem;
+      border-top: 1px solid var(--gris-oscuro);
+    }
+    .curso-nivel {
+      font-size: .6rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      padding: .2rem .6rem;
+      border-radius: 1px;
+      font-weight: 700;
+    }
+    .nivel-basico  { background: rgba(76,175,80,.15);  color: #4caf50; }
+    .nivel-medio   { background: rgba(201,146,43,.15); color: var(--oro); }
+    .nivel-avanzado{ background: rgba(224,90,28,.15);  color: var(--acento); }
+
+    .curso-btn {
+      font-size: .65rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--oro);
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      transition: color .2s;
+    }
+    .curso-btn:hover { color: var(--oro-claro); }
+
+    /* CTA Banner */
+    .asesorias-cta {
+      background: linear-gradient(135deg, var(--gris-medio) 0%, var(--carbon) 100%);
+      border: 1px solid rgba(201,146,43,.2);
+      border-radius: 4px;
+      padding: 3rem 2.5rem;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 2rem;
+      align-items: center;
+      margin-top: 1rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .asesorias-cta::before {
+      content: '⛏';
+      position: absolute;
+      right: 8rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 8rem;
+      opacity: .04;
+      pointer-events: none;
+    }
+    .asesorias-cta h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+      color: var(--blanco);
+      letter-spacing: .06em;
+      margin-bottom: .4rem;
+    }
+    .asesorias-cta p {
+      font-size: .82rem;
+      color: var(--gris-claro);
+      line-height: 1.6;
+      max-width: 560px;
+    }
+    .asesorias-cta-btns {
+      display: flex;
+      flex-direction: column;
+      gap: .75rem;
+      flex-shrink: 0;
+    }
+
+    /* Modal de inscripción */
+    .asesoria-modal-overlay {
+      position: fixed; inset: 0; z-index: 2000;
+      background: rgba(0,0,0,.8);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .asesoria-modal-overlay.open { display: flex; }
+    .asesoria-modal {
+      background: var(--gris-oscuro);
+      border: 1px solid rgba(201,146,43,.3);
+      border-radius: 6px;
+      padding: 2.5rem;
+      width: 100%;
+      max-width: 480px;
+      position: relative;
+      animation: fadeUp .35s ease;
+    }
+    .modal-close {
+      position: absolute;
+      top: 1rem; right: 1rem;
+      background: var(--gris-medio);
+      border: none;
+      color: var(--gris-claro);
+      width: 32px; height: 32px;
+      border-radius: 50%;
+      font-size: 1rem;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .2s;
+    }
+    .modal-close:hover { background: var(--roca); color: var(--blanco); }
+    .modal-titulo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.6rem;
+      letter-spacing: .06em;
+      color: var(--blanco);
+      margin-bottom: .25rem;
+    }
+    .modal-curso-nombre {
+      font-size: .78rem;
+      color: var(--oro);
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+    }
+    .modal-field { margin-bottom: 1rem; }
+    .modal-field label {
+      display: block;
+      font-size: .65rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gris-claro);
+      margin-bottom: .4rem;
+      font-weight: 600;
+    }
+    .modal-field input,
+    .modal-field select {
+      width: 100%;
+      padding: .7rem 1rem;
+      background: var(--carbon);
+      border: 1px solid var(--gris-medio);
+      border-radius: 3px;
+      color: var(--blanco);
+      font-family: 'Barlow', sans-serif;
+      font-size: .88rem;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .modal-field input:focus,
+    .modal-field select:focus { border-color: var(--oro); }
+    .modal-field select option { background: var(--gris-oscuro); }
+    .modal-btn-wa {
+      width: 100%;
+      padding: .9rem;
+      margin-top: .5rem;
+      background: #25D366;
+      color: #fff;
+      font-weight: 700;
+      font-size: .85rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      transition: background .2s;
+    }
+    .modal-btn-wa:hover { background: #1ebe5d; }
+
+    @media (max-width: 860px) {
+      .asesorias-intro   { grid-template-columns: 1fr; gap: 2.5rem; }
+      .asesorias-modos   { grid-template-columns: 1fr 1fr; }
+      .asesorias-cta     { grid-template-columns: 1fr; }
+      .asesorias-cta-btns{ flex-direction: row; flex-wrap: wrap; }
+    }
+    @media (max-width: 520px) {
+      .asesorias-modos { grid-template-columns: 1fr; }
+    }
+
+    /* === MODAL TAGS CARRERA === */
+    .carrera-tags .tag {
+      cursor: pointer;
+      transition: background .2s, color .2s, border-color .2s;
+    }
+    .carrera-tags .tag:hover {
+      background: rgba(201,146,43,.25);
+      border-color: var(--oro);
+      color: var(--oro-claro);
+    }
+    .tag-modal-overlay {
+      position: fixed; inset: 0; z-index: 3000;
+      background: rgba(0,0,0,.75);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .tag-modal-overlay.open { display: flex; }
+    .tag-modal {
+      background: var(--gris-oscuro);
+      border: 1px solid rgba(201,146,43,.3);
+      border-radius: 6px;
+      padding: 2rem 2.2rem;
+      width: 100%;
+      max-width: 420px;
+      position: relative;
+      animation: fadeUp .3s ease;
+    }
+    .tag-modal::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--oro), var(--acento));
+      border-radius: 6px 6px 0 0;
+    }
+    .tag-modal-close {
+      position: absolute; top: .9rem; right: .9rem;
+      background: var(--gris-medio); border: none;
+      color: var(--gris-claro); width: 30px; height: 30px;
+      border-radius: 50%; font-size: .9rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .2s;
+    }
+    .tag-modal-close:hover { background: var(--roca); color: var(--blanco); }
+    .tag-modal-icon { font-size: 2rem; margin-bottom: .6rem; }
+    .tag-modal-titulo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.6rem; letter-spacing: .06em;
+      color: var(--blanco); margin-bottom: .2rem;
+    }
+    .tag-modal-subtitulo {
+      font-size: .68rem; letter-spacing: .2em;
+      text-transform: uppercase; color: var(--oro);
+      font-weight: 700; margin-bottom: 1rem;
+    }
+    .tag-modal-desc {
+      font-size: .88rem; color: var(--gris-claro);
+      line-height: 1.7;
+    }
+    .tag-modal-lista {
+      margin-top: .85rem; padding-left: 0;
+      list-style: none; display: flex;
+      flex-direction: column; gap: .4rem;
+    }
+    .tag-modal-lista li {
+      font-size: .8rem; color: var(--gris-claro);
+      display: flex; align-items: flex-start; gap: .5rem;
+    }
+    .tag-modal-lista li::before {
+      content: '⛏';
+      font-size: .7rem; flex-shrink: 0;
+      margin-top: .1rem;
+    }

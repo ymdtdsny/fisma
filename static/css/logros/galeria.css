@@ -1,0 +1,101 @@
+/* ============================================================
+       GALERÍA DE FOTOS
+       ============================================================ */
+    #galeria { background: var(--carbon); }
+
+    /* ─────────────────────────────────────────────────────────
+       📷 CÓMO AGREGAR FOTOS A LA GALERÍA
+       Las instrucciones están en el HTML, dentro de la sección
+       <section id="galeria">. No hace falta tocar este estilo.
+    ──────────────────────────────────────────────────────────── */
+
+    /* Cada evento es un grupo con su título y sus fotos */
+    .galeria-evento { margin-bottom:3rem; }
+    .galeria-evento:last-child { margin-bottom:0; }
+    .galeria-evento.oculto { display:none; }
+    .galeria-evento.aparecer { animation: logroAparecer .4s ease; }
+    .galeria-evento-cabecera {
+      display:flex; align-items:baseline; justify-content:space-between;
+      gap:1rem; margin-bottom:1rem; padding-bottom:.6rem;
+      border-bottom:1px solid rgba(201,146,43,.2);
+    }
+    .galeria-evento-titulo {
+      font-size:1rem; font-weight:700; color:var(--blanco);
+      letter-spacing:.05em; text-transform:uppercase; margin:0;
+    }
+    .galeria-evento-cantidad {
+      font-size:.68rem; letter-spacing:.15em; text-transform:uppercase;
+      color:var(--oro); white-space:nowrap;
+    }
+
+    /* Mosaico justificado: filas de igual altura, cada foto completa
+       en su proporción real (sin recortes ni huecos).
+       --r = ancho/alto de la foto (lo calcula el script solo). */
+    .galeria-fotos {
+      --alto: 230px;
+      display:flex; flex-wrap:wrap; align-items:flex-start; gap:.6rem;
+    }
+    .galeria-fotos::after { content:''; flex-grow:999999; }
+    .galeria-fotos img {
+      --r: 1.5;
+      flex-grow: var(--r);
+      flex-basis: calc(var(--r) * var(--alto));
+      width:0; height:auto; aspect-ratio: var(--r);
+      object-fit:cover; border-radius:2px;
+      background:var(--roca); cursor:zoom-in;
+      transition: transform .3s, filter .3s, box-shadow .3s;
+    }
+    .galeria-fotos img:hover,
+    .galeria-fotos img:focus-visible {
+      filter:brightness(1.08); transform:translateY(-3px);
+      box-shadow:0 10px 30px rgba(0,0,0,.45);
+    }
+    .galeria-fotos img:focus-visible { outline:2px solid var(--oro); outline-offset:2px; }
+
+    /* ── VISOR DE FOTOS (LIGHTBOX) ── */
+    .lightbox {
+      position:fixed; inset:0; z-index:9999;
+      background:rgba(5,6,8,.95);
+      display:flex; flex-direction:column;
+      align-items:center; justify-content:center;
+      padding:4rem 4.5rem 2rem;
+      opacity:0; visibility:hidden;
+      transition: opacity .3s, visibility .3s;
+    }
+    .lightbox.open { opacity:1; visibility:visible; }
+    .lightbox-figure {
+      margin:0; max-width:1100px; width:100%;
+      display:flex; flex-direction:column; align-items:center;
+    }
+    .lightbox-img {
+      max-width:100%; max-height:calc(100vh - 11rem);
+      object-fit:contain; border-radius:2px;
+      box-shadow:0 10px 40px rgba(0,0,0,.6);
+      transform:scale(.96); transition: transform .3s;
+      user-select:none; -webkit-user-drag:none;
+    }
+    .lightbox.open .lightbox-img { transform:scale(1); }
+    .lightbox-caption {
+      margin-top:1rem; width:100%;
+      display:flex; justify-content:space-between; align-items:center; gap:1rem;
+      border-top:2px solid var(--oro); padding-top:.75rem;
+    }
+    .lightbox-caption span {
+      font-size:.85rem; letter-spacing:.1em;
+      text-transform:uppercase; color:var(--blanco);
+    }
+    .lightbox-counter {
+      font-size:.75rem; color:var(--oro); white-space:nowrap;
+    }
+    .lightbox-btn {
+      position:absolute; background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.15); color:var(--blanco);
+      width:48px; height:48px; border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      font-size:1.1rem; cursor:pointer;
+      transition: background .2s, color .2s;
+    }
+    .lightbox-btn:hover { background:var(--oro); color:var(--negro); }
+    .lightbox-close { top:1rem; right:1rem; }
+    .lightbox-prev  { left:1rem;  top:50%; transform:translateY(-50%); }
+    .lightbox-next  { right:1rem; top:50%; transform:translateY(-50%); }

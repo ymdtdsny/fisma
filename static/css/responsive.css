@@ -1,0 +1,50 @@
+/* ============================================================
+       RESPONSIVE
+       ============================================================ */
+    @media (max-width:1024px) {
+      #sobre, .carrera-inner, .univ-inner, .contacto-inner {
+        grid-template-columns:1fr;
+        gap:3rem;
+      }
+      .sobre-img-badge { bottom:-12px; right:-12px; }
+      .footer-top { grid-template-columns:1fr 1fr; }
+    }
+    @media (max-width:768px) {
+      nav { padding:.75rem 5%; }
+      .nav-menu { display:none; }
+      .hamburger { display:flex; }
+
+      section { padding:4rem 5%; }
+      .evento-item { grid-template-columns:60px 1fr; }
+      .evento-img { display:none; }
+
+      .footer-top { grid-template-columns:1fr; gap:2rem; }
+      .footer-bottom { flex-direction:column; text-align:center; }
+      .hero-title { font-size: clamp(2.5rem,12vw,5rem); }
+      /* 👇 AGREGA ESTO AL FINAL, ANTES DEL CIERRE } */
+      .hero-bg {
+        background:
+            linear-gradient(165deg, rgba(10,10,10,.85) 0%, rgba(28,33,40,.7) 100%),
+            url('../img/portada-movil.jpg') center center/cover no-repeat;
+        }
+    }
+    
+    @media (max-width:768px) {
+      .galeria-fotos { --alto: 170px; }
+      .lightbox { padding:3.5rem 1rem 5.5rem; }
+      .lightbox-img { max-height:calc(100vh - 13rem); }
+      .lightbox-caption span { font-size:.75rem; }
+      .lightbox-btn { width:42px; height:42px; }
+      .lightbox-prev, .lightbox-next { top:auto; bottom:1rem; transform:none; }
+      .lightbox-prev { left:calc(50% - 52px); }
+      .lightbox-next { right:calc(50% - 52px); }
+      .lightbox-close { top:.75rem; right:.75rem; }
+    }
+
+    @media (max-width:520px) {
+      .galeria-fotos { --alto: 120px; gap:.4rem; }
+      .galeria-evento { margin-bottom:2.25rem; }
+      .galeria-evento-titulo { font-size:.85rem; }
+      .sobre-features { grid-template-columns:1fr; }
+      .univ-data-grid { grid-template-columns:1fr; }
+    }

@@ -1,0 +1,71 @@
+/* ============================================================
+       EVENTOS
+       ============================================================ */
+    #eventos { background: var(--carbon); }
+    .eventos-list { display:flex; flex-direction:column; gap:1.5rem; }
+
+    /* ─────────────────────────────────────────────────────────
+       📅 CÓMO AGREGAR UN EVENTO
+       ─────────────────────────────────────────────────────────
+       Copia el bloque <div class="evento-item"> completo
+       y pégalo dentro de <div class="eventos-list">.
+       Cambia:
+         · <span class="evento-dia"> → número del día
+         · <span class="evento-mes"> → mes abreviado
+         · <span class="evento-hora"> → hora del evento
+         · <h3> → nombre del evento
+         · <p> → descripción corta
+         · <span class="evento-lugar"> → lugar del evento
+         · La URL en style="background-image:url(...)"
+           → foto del evento
+    ──────────────────────────────────────────────────────────── */
+
+    .evento-item {
+      display:grid; grid-template-columns:80px 1fr auto;
+      gap:1.5rem; align-items:center;
+      padding:1.5rem;
+      background: var(--gris-oscuro);
+      border-left:4px solid var(--oro);
+      transition: border-color .3s, background .3s;
+    }
+    .evento-item:hover {
+      border-color:var(--acento);
+      background: var(--gris-medio);
+    }
+    .evento-fecha-box {
+      text-align:center;
+    }
+    .evento-dia {
+      display:block;
+      font-family:'Bebas Neue', sans-serif;
+      font-size:3rem; line-height:1;
+      color:var(--oro);
+    }
+    .evento-mes {
+      display:block;
+      font-size:.6rem; letter-spacing:.2em;
+      text-transform:uppercase; color:var(--gris-claro);
+    }
+    .evento-info h3 {
+      font-size:1.05rem; font-weight:700;
+      color:var(--blanco); margin-bottom:.35rem;
+    }
+    .evento-info p { font-size:.82rem; color:var(--gris-claro); line-height:1.5; margin-bottom:.5rem; }
+    .evento-meta { display:flex; gap:1rem; flex-wrap:wrap; }
+    .evento-hora, .evento-lugar {
+      font-size:.68rem; letter-spacing:.1em;
+      text-transform:uppercase; color:var(--gris-claro);
+      display:flex; align-items:center; gap:.3rem;
+    }
+    .evento-img {
+      width:100px; height:80px;
+      object-fit:cover; border-radius:1px;
+      background: var(--roca) center/cover;
+      /*
+      ┌────────────────────────────────────────────────────────┐
+      │  📸 FOTO DEL EVENTO                                    │
+      │  Reemplaza el background-image con la URL de tu foto  │
+      │  Ej: url('../../img/eventos/congreso.jpg')                   │
+      └────────────────────────────────────────────────────────┘
+      */
+    }

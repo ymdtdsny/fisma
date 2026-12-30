@@ -1,0 +1,29 @@
+/* ============================================================
+       ESTADÍSTICAS / COUNTERS
+       ============================================================ */
+    #stats {
+      background: var(--gris-oscuro);
+      padding:4rem 6%;
+      border-top:1px solid rgba(201,146,43,.15);
+      border-bottom:1px solid rgba(201,146,43,.15);
+    }
+    .stats-grid {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+      gap:2rem;
+      text-align:center;
+    }
+    .stat-item {}
+    .stat-number {
+      font-family:'Bebas Neue', sans-serif;
+      font-size: clamp(3rem,6vw,5rem);
+      color: var(--oro);
+      line-height:1;
+    }
+    .stat-label {
+      font-size:.72rem;
+      letter-spacing:.2em;
+      text-transform:uppercase;
+      color: var(--gris-claro);
+      margin-top:.4rem;
+    }

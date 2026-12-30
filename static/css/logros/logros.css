@@ -1,0 +1,93 @@
+/* ============================================================
+       LOGROS / GALERÍA
+       ============================================================ */
+    #logros { background: var(--negro); }
+    .logros-grid {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+      gap:1.5rem;
+    }
+
+    /* ─────────────────────────────────────────────────────────
+       🏆 CÓMO AGREGAR UN LOGRO
+       Las instrucciones están en el HTML, dentro de la sección
+       <section id="logros">. No hace falta tocar este estilo.
+    ──────────────────────────────────────────────────────────── */
+
+    .logro-card {
+      background: var(--gris-oscuro);
+      padding:2rem;
+      position:relative; overflow:hidden;
+      border-radius:2px;
+      transition: transform .3s, box-shadow .3s;
+    }
+    .logro-card:hover { transform:translateY(-4px); box-shadow:0 16px 40px rgba(0,0,0,.4); }
+    .logro-card::before {
+      content:'';
+      position:absolute; top:0; left:0; right:0;
+      height:3px;
+      background:linear-gradient(90deg, var(--oro), var(--acento));
+    }
+    .logro-icon {
+      font-size:2.5rem; margin-bottom:1rem;
+    }
+    .logro-card h3 {
+      font-size:1rem; font-weight:700; color:var(--blanco);
+      margin-bottom:.5rem;
+    }
+    .logro-card p { font-size:.82rem; color:var(--gris-claro); line-height:1.6; }
+    .logro-año {
+      display:inline-block; margin-top:1rem;
+      font-size:.65rem; letter-spacing:.2em; text-transform:uppercase;
+      color:var(--oro); background:rgba(201,146,43,.1);
+      padding:.25rem .7rem; border-radius:1px;
+    }
+
+    /* ── GANADORES DE CADA LOGRO ── */
+    .logro-ganadores {
+      list-style:none; margin:1rem 0 0; padding:.85rem 0 0;
+      border-top:1px solid rgba(201,146,43,.2);
+    }
+    .logro-ganadores::before {
+      content:'Ganadores';
+      display:block; margin-bottom:.5rem;
+      font-size:.62rem; letter-spacing:.2em; text-transform:uppercase;
+      color:var(--oro);
+    }
+    .logro-ganadores li {
+      position:relative; padding-left:1.1rem; margin-bottom:.3rem;
+      font-size:.8rem; color:var(--blanco); line-height:1.4;
+    }
+    .logro-ganadores li::before {
+      content:'\f007'; font-family:'Font Awesome 6 Free'; font-weight:900;
+      position:absolute; left:0; top:.1rem;
+      font-size:.62rem; color:var(--oro);
+    }
+
+    /* ── FILTRO DE LOGROS POR AÑO ── */
+    .logros-filtro {
+      display:flex; flex-wrap:wrap; gap:.6rem;
+      margin-bottom:2rem;
+    }
+    .filtro-btn {
+      background:transparent; color:var(--gris-claro);
+      border:1px solid rgba(201,146,43,.35);
+      padding:.55rem 1.3rem; border-radius:2px;
+      font-family:inherit; font-size:.75rem; font-weight:600;
+      letter-spacing:.15em; text-transform:uppercase;
+      cursor:pointer; transition: background .2s, color .2s, border-color .2s;
+    }
+    .filtro-btn:hover { border-color:var(--oro); color:var(--oro); }
+    .filtro-btn.activo { background:var(--oro); border-color:var(--oro); color:var(--negro); }
+    .filtro-select { appearance:none; -webkit-appearance:none; }
+    .filtro-select option { background:var(--gris-oscuro); color:var(--blanco); }
+    .logro-card.oculto { display:none; }
+    .logro-card.aparecer { animation: logroAparecer .4s ease; }
+    @keyframes logroAparecer {
+      from { opacity:0; transform:translateY(12px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    @media (max-width:520px) {
+      .logros-filtro { gap:.5rem; }
+      .filtro-btn { flex:1 1 calc(33.333% - .5rem); padding:.6rem .5rem; text-align:center; }
+    }

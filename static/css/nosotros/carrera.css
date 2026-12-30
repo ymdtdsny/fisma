@@ -1,0 +1,30 @@
+/* ============================================================
+       LA CARRERA (Ciencias Físico Matemáticas)
+       ============================================================ */
+    #carrera {
+      background: linear-gradient(135deg, var(--gris-oscuro) 0%, var(--carbon) 100%);
+    }
+    .carrera-inner {
+      display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center;
+    }
+    .carrera-img {
+      width:100%; height:380px; object-fit:cover; border-radius:2px;
+      position:relative;
+      background: var(--roca) center/cover;
+      /*
+      ┌────────────────────────────────────────────────────────┐
+      │  📸 FOTO "LA CARRERA"                                  │
+      │  Cambia background-image a la URL de tu foto           │
+      │  Ej: url('../../img/carrera.jpg')                            │
+      └────────────────────────────────────────────────────────┘
+      */
+    }
+    .carrera-tags { display:flex; gap:.75rem; flex-wrap:wrap; margin-top:1.5rem; }
+    .tag {
+      padding:.35rem .85rem;
+      background:rgba(201,146,43,.1);
+      border:1px solid rgba(201,146,43,.3);
+      color:var(--oro);
+      font-size:.68rem; letter-spacing:.15em; text-transform:uppercase;
+      border-radius:1px;
+    }

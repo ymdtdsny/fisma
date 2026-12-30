@@ -1,0 +1,55 @@
+/* ============================================================
+       SOBRE NOSOTROS
+       ============================================================ */
+    #sobre {
+      background: var(--carbon);
+      display:grid; grid-template-columns:1fr 1fr; gap:5rem;
+      align-items:center;
+    }
+    .sobre-img-wrap {
+      position:relative;
+    }
+    .sobre-img-main {
+      width:100%; height:420px; object-fit:cover;
+      border-radius:2px;
+      /*
+      ┌────────────────────────────────────────────────────────┐
+      │  📸 FOTO "SOBRE NOSOTROS"                              │
+      │  Reemplaza el src de esta etiqueta <img> con la ruta  │
+      │  de tu foto. Ej: src="img/sobre.jpg"                  │
+      │  Tamaño recomendado: 800×550px                         │
+      └────────────────────────────────────────────────────────┘
+      */
+    }
+    .sobre-img-badge {
+      position:absolute; bottom:-24px; right:-24px;
+      width:130px; height:130px;
+      background: var(--oro);
+      border-radius:50%;
+      display:flex; flex-direction:column;
+      align-items:center; justify-content:center;
+      text-align:center;
+      padding:1rem;
+      box-shadow:0 8px 32px rgba(0,0,0,.4);
+    }
+    .sobre-img-badge strong {
+      font-family:'Bebas Neue', sans-serif;
+      font-size:2.2rem; line-height:1;
+      color: var(--negro);
+    }
+    .sobre-img-badge span {
+      font-size:.55rem; letter-spacing:.12em; text-transform:uppercase;
+      color: var(--negro); margin-top:.15rem;
+    }
+    .sobre-features {
+      display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; margin-top:2rem;
+    }
+    .sobre-feat {
+      display:flex; gap:.75rem; align-items:flex-start;
+      padding:1rem;
+      background: var(--gris-oscuro);
+      border-left:3px solid var(--oro);
+    }
+    .sobre-feat-icon { font-size:1.5rem; flex-shrink:0; }
+    .sobre-feat-text strong { display:block; font-size:.82rem; color:var(--blanco); margin-bottom:.2rem; }
+    .sobre-feat-text span { font-size:.75rem; color:var(--gris-claro); line-height:1.5; }

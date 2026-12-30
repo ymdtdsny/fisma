@@ -1,0 +1,24 @@
+
+
+  .bib-tools{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+  .bib-buscar{flex:1;min-width:220px;background:var(--gris-oscuro);border:1px solid rgba(201,146,43,.2);color:var(--blanco);padding:.7rem 1rem;border-radius:3px;font:inherit;font-size:.9rem}
+  .bib-buscar:focus{outline:none;border-color:var(--oro)}
+  .bib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem;margin-bottom:3rem}
+  .bib-card{background:var(--gris-oscuro);border-radius:2px;padding:1.5rem;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;gap:.5rem}
+  .bib-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--oro),var(--acento))}
+  .bib-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.4)}
+  .bib-cat{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--oro)}
+  .bib-card h3{font-size:1rem;color:var(--blanco);line-height:1.35}
+  .bib-card p{font-size:.8rem;color:var(--gris-claro)}
+  .bib-acc{display:flex;gap:.8rem;margin-top:auto;padding-top:.8rem}
+  .bib-acc a{font-size:.8rem;font-weight:700;color:var(--oro)}
+  .bib-acc a:hover{color:var(--oro-claro)}
+  .bib-vacio{grid-column:1/-1;padding:2rem;text-align:center;color:var(--gris-claro);border:1px dashed rgba(201,146,43,.3);border-radius:4px;font-size:.9rem}
+  .bib-subir{display:grid;grid-template-columns:1fr 1.2fr;gap:2rem;background:var(--gris-oscuro);border:1px solid rgba(201,146,43,.2);border-radius:4px;padding:2rem}
+  .bib-subir h3{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:.06em;color:var(--oro);margin-bottom:.5rem}
+  .bib-subir p{color:var(--gris-claro);font-size:.88rem}
+  .bib-subir form{display:grid;gap:.7rem}
+  .bib-subir input,.bib-subir select{width:100%;background:var(--carbon);border:1px solid rgba(201,146,43,.2);color:var(--blanco);padding:.65rem .8rem;border-radius:3px;font:inherit;font-size:.88rem}
+  .bib-subir input:focus,.bib-subir select:focus{outline:none;border-color:var(--oro)}
+  .bib-subir .btn-primary{border:0;cursor:pointer;font:inherit;font-weight:700}
+  @media(max-width:800px){.bib-subir{grid-template-columns:1fr}}

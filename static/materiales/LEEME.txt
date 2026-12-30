@@ -1,0 +1,1 @@
+Sube aquí tus PDFs (nombres sin espacios ni tildes) y regístralos en static/data/materiales.js
